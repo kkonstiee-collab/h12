@@ -1,0 +1,12 @@
+Fertiges Projekt (Fabric 1.20.1). Dies ist Quellcode, die Jar entsteht erst beim Bauen.
+
+Variante A - auf deinem PC (Java 17 noetig):
+  In diesem Ordner ein Terminal oeffnen und ausfuehren:  gradlew build   (Windows: gradlew.bat build)
+  Die Jar liegt danach in build/libs/hotbarfade-1.0.0.jar  (nicht die Datei mit -sources).
+
+Variante B - ohne Installation, mit GitHub:
+  Kostenloses GitHub-Konto, neues Repository, den INHALT dieses Ordners hochladen (inkl. Ordner .github).
+  Im Reiter "Actions" laeuft der Build automatisch; danach unter "Artifacts" hotbarfade-jar herunterladen
+  (ZIP enthaelt die Jar).
+
+Dann in Modrinth: Profil (Fabric 1.20.1) -> Add content -> Add from file. Fabric API muss im Profil installiert sein.
